@@ -1,0 +1,74 @@
+@font-face {
+    font-family: Boycott;
+    src: url(fonts/Boycott/BOYCOTT_.ttf) format("truetype");
+    
+}
+
+@font-face {
+    font-family: Gaegu;
+    src: url(fonts/gaegu/Gaegu-Regular.ttf) format("truetype");
+    
+}
+
+@font-face {
+    font-family: Gaegu_Bold;
+    src: url(fonts/gaegu/Gaegu-Bold.ttf) format("truetype");
+    
+}
+
+
+a { 
+    font-size: 125%;
+    color: #ffffff; 
+    font-family: "Gaegu"
+}
+
+a:hover { 
+    color: #ffb7c8; 
+}
+
+ul{
+    list-style-type: none;
+    padding-left: 0px;
+
+}
+
+li{
+    background-image: url(Kurokiba\ web\ resources/buttonbg.png);
+    background-repeat: no-repeat;
+    background-position: 0px;
+
+}
+
+body {
+  background-image: url("Kurokiba\ web\ resources/bgstaticx.jpg");
+  background-repeat: no-repeat;
+  background-size: 2100px;
+  background-position: center;
+  background-attachment: fixed;
+
+}
+
+p {
+    font-size: 125%;
+    font-family:"Gaegu";
+    color: #ff678a
+}
+
+h2, h3 {
+    font-size: 250%;
+	padding: 10px;
+	margin: 0;
+	font-family: "Boycott";
+	color: #ff678a;
+}
+
+label{
+    font-size: 175%;
+    font-family:"Boycott";
+    color: #ff678a
+}
+
+#merch{
+    margin: 50px;
+  }
