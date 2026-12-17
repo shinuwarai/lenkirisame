@@ -41,6 +41,7 @@ li{
 }
 
 body {
+	background-color: #1f1b1a;
   background-image: url("Kurokiba\ web\ resources/bgstaticx.jpg");
   background-repeat: no-repeat;
   background-size: cover;
